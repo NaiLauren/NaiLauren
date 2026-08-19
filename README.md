@@ -1,4 +1,4 @@
-## Hi — I'm Nai
+## Hi — I'm Nai (Nicolás Laurenzano)
 
 I build the software small businesses actually run on: mobile apps, web systems
 and the internal tools nobody sees but everybody depends on.
@@ -29,4 +29,4 @@ TypeScript · React Native · Swift · Kotlin · JavaScript · Firebase · Merca
 - Minimum project **USD 200**. Small jobs welcome
 - Written contact preferred (email or DM), calls only if you'd rather
 
-📬 **Nicolauren369@gmail.com** · 🌐 **[estudio-forja.vercel.app](https://estudio-forja.vercel.app)**
+💼 **[LinkedIn](https://www.linkedin.com/in/nicolas-laurenzano)** · 📬 **Nicolauren369@gmail.com** · 🌐 **[estudio-forja.vercel.app](https://estudio-forja.vercel.app)**
